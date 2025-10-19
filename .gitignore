@@ -361,3 +361,24 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+/.plastic
+/.vscode
+/Assets/Resources/Arts
+/Assets/Resources/Prefabs
+/Assets/Resources/Sounds
+/Assets/Scripts/Data/SDSaveData.cs
+/Assets/Scripts/Data
+/Assets/TextMesh Pro
+/Library
+/Temp
+/UIElementsSchema
+/UserSettings
+/ProjectSettings
+/Assets/Unity.VisualScripting.Generated/VisualScripting.Flow
+/Assets/UI Toolkit
+/Assets/Settings
+/.vsconfig
+/Assembly-CSharp-Editor.csproj
+/Assembly-CSharp.csproj
+/packages.config
+/Yuvhahane Dungeon.sln
